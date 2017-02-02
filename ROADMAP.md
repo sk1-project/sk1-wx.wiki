@@ -20,10 +20,11 @@ on wxgtk3.0
   * [x] SVG import/export 
   * ...
 * sK1 2.0rc4
-  * [ ] task 1
-  * [ ] task 2
-  * [ ] task 3
-    * [ ] sub-task
+  * [ ] task1
+  * [ ] task2
+  * [ ] task3
+    * [ ] sub-task1 for task3
+    * [ ] sub-task2 for task3
     * ...
 * sK1 2.0 (release)
 * ...
