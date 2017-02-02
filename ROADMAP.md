@@ -2,6 +2,7 @@
 * sK1 2.0rc1
   * [x] rewrite sK1 0.xx on wxPython
   * [x] SK2 format specification
+  * [x] PDF/X-4 export
   * ...
 * sK1 2.0rc2
   * [x] ported sK1 code
