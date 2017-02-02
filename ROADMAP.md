@@ -1,0 +1,19 @@
+ROADMAP (update it)
+* sK1 2.0rc1
+  * [x] rewrite sK1 0.xx to wxPython
+  * [x] SK2 format specification
+...
+* sK1 2.0rc2
+  * [x] SK & SK1 import/export
+...
+* sK1 2.0rc3
+  * [x] SVG import/export 
+...
+* sK1 2.0rc4
+  * [ ] task 1
+  * [ ] task 2
+  * [ ] task 3
+    * [ ] sub-task
+...
+* sK1 2.0 (release)
+...
