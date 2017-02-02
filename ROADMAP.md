@@ -4,7 +4,7 @@
   * [x] SK2 format specification
   * ...
 * sK1 2.0rc2
-* [x] ported sK1 code
+  * [x] ported sK1 code
 on wxgtk3.0
   * [x] Text on Path plugin
   * [x] Text on Circle plugin
