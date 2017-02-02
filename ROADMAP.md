@@ -1,9 +1,14 @@
 # ROADMAP (update it)
 * sK1 2.0rc1
-  * [x] rewrite sK1 0.xx to wxPython
+  * [x] rewrite sK1 0.xx on wxPython
   * [x] SK2 format specification
   * ...
 * sK1 2.0rc2
+* [x] ported sK1 code
+on wxgtk3.0
+  * [x] Text on Path plugin
+  * [x] Text on Circle plugin
+  * [x] Document Properties dialog
   * [x] Markup context tools
   * [x] Iconizer plugin
   * [x] CUPS (Common Unix Printing System) printer management support
