@@ -4,9 +4,10 @@
   * [x] SK2 format specification
   * ...
 * sK1 2.0rc2
-  * [x] SK & SK1 import/export
+  * [x] virtual PDF printer support
   * ...
 * sK1 2.0rc3
+  * [x] SK & SK1 import/export
   * [x] SVG import/export 
   * ...
 * sK1 2.0rc4
