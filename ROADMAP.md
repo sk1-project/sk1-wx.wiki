@@ -4,6 +4,8 @@
   * [x] SK2 format specification
   * ...
 * sK1 2.0rc2
+  * [x] Markup context tools
+  * [x] Iconizer plugin
   * [x] CUPS (Common Unix Printing System) printer management support
   * [x] print preview dialog
   * [x] virtual PDF printer support
@@ -20,3 +22,5 @@
     * ...
 * sK1 2.0 (release)
 * ...
+## Reference
+* https://twitter.com/sK1ProjectOrg
