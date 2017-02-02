@@ -4,6 +4,8 @@
   * [x] SK2 format specification
   * ...
 * sK1 2.0rc2
+  * [x] CUPS (Common Unix Printing System) printer management support
+  * [x] print preview dialog
   * [x] virtual PDF printer support
   * ...
 * sK1 2.0rc3
