@@ -1,4 +1,4 @@
-ROADMAP (update it)
+# ROADMAP (update it)
 * sK1 2.0rc1
   * [x] rewrite sK1 0.xx to wxPython
   * [x] SK2 format specification
@@ -16,4 +16,4 @@ ROADMAP (update it)
     * [ ] sub-task
     * ...
 * sK1 2.0 (release)
-...
+* ...
