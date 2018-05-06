@@ -1,4 +1,9 @@
 # ROADMAP (update it)
+
+[MILESTONES](https://github.com/sk1project/sk1-wx/milestones)
+
+
+
 * sK1 2.0rc1
   * [x] rewrite sK1 0.xx on wxPython
   * [x] SK2 format specification
