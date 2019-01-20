@@ -221,5 +221,6 @@
 | :---                             | :---:            | :---:            |:---:|
 | Temporarily disable snapping     | Shift+mouse      |                  |     |
 | Snap handles to angle steps      | Ctrl+mouse       | Ctrl+mouse       |     |
+| End line                         | Dbl-click        |                  |     |
 | Add new subline                  | Ctrl+Dbl-click   |                  |     |
 | Cancel current line              | Esc              |                  |     |
