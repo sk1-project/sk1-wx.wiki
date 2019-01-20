@@ -213,3 +213,12 @@
 | Underline                        |                  | Ctrl+U           |     |
 | Use Drop Cup                     |                  | Ctrl+Shift+D     |     |
 | 1/4 Em Space                     |                  | Ctrl+Alt+Space   |     |
+
+
+# Poliline / Curve Tool Creators
+
+| Description                      | sK1 v2.0rc4      | CorelDRAW        |     |
+| :---                             | :---:            | :---:            |:---:|
+| Temporarily disable snapping     | Shift+mouse      |                  |     |
+| Snap handles to angle steps      | Ctrl+mouse       | Ctrl+mouse       |     |
+| Cancel current line              | Esc              |                  |     |
