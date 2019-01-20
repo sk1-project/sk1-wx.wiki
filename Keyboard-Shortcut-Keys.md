@@ -215,7 +215,7 @@
 | 1/4 Em Space                     |                  | Ctrl+Alt+Space   |     |
 
 
-# Poliline / Curve Tool Creators
+# Polyline / Curve Tool Creators
 
 | Description                      | sK1 v2.0rc4      | CorelDRAW        |     |
 | :---                             | :---:            | :---:            |:---:|
