@@ -1,3 +1,9 @@
+#### Legenda
+
+   :x: conflict
+   :warning: differ
+
+
 # Keyboard Shortcut Keys
 
 | Description                      | sK1 v2.0rc4      | CorelDRAW        |     |
@@ -17,7 +23,7 @@
 | Bring Up Property Bar            |                  | Ctrl+Enter       |     |
 | Center to Page                   |                  | P                |     |
 | Character Formatting             |                  | Ctrl+T           |     |
-| Close                            | Ctrl+W           |                  |  *  |
+| Close                            | Ctrl+W           |                  | :x: |
 | Color Balance...                 |                  | Ctrl+Shift+B     |     |
 | Combine                          | Ctrl+L           | Ctrl+L           |     |
 | Contour                          |                  | Ctrl+F9          |     |
@@ -28,13 +34,13 @@
 | Copy                             |                  | Ctrl+Insert      |     |
 | Copy Fill                        | Shift+F11        |                  |     |
 | Copy Outline Color               | Shift+F12        |                  |     |
-| Uniform Fill                     | F11              | Shift+F11        |  -  |
-| Fountain Fill                    |                  | F11              |  *  |
-| Outline Color                    | F12              | Shift+F12        |  -  |
+| Uniform Fill                     | F11              | Shift+F11        |:warning:|
+| Fountain Fill                    |                  | F11              | :x: |
+| Outline Color                    | F12              | Shift+F12        |:warning:|
 | Cut                              | Ctrl+X           | Ctrl+X           |     |
 | Cut                              | Shift+Delete     | Shift+Delete     |     |
 | Delete                           | Delete           | Delete           |     |
-| Deselect                         | Ctrl+Shift+A     | Esc              |  -  |
+| Deselect                         | Ctrl+Shift+A     | Esc              |:warning:|
 | Distribute Bottom                |                  | Shift+B          |     |
 | Distribute Centers Horizontally  |                  | Shift+E          |     |
 | Distribute Centers Vertically    |                  | Shift+C          |     |
@@ -46,8 +52,8 @@
 | Duplicate                        | Ctrl+D           | Ctrl+D           |     |
 | Duplicate In Place               |                  | NumpadAdd        |     |
 | Dynamic Guides                   |                  | Alt+Shift+D      |     |
-| Edit Text...                     | F8               | Ctrl+Shift+T     |  -  |
-| Ellipse                          |                  | F7               |  *  |
+| Edit Text...                     | F8               | Ctrl+Shift+T     |:warning:|
+| Ellipse                          |                  | F7               | :x: |
 | Envelope                         |                  | Ctrl+F7          |     |
 | Eraser                           |                  | X                |     |
 | Exit                             | Alt+F4           | Alt+F4           |     |
@@ -91,28 +97,28 @@
 | Pan Up                           |                  | Alt+Up           |     |
 | Paste                            | Ctrl+V           | Ctrl+V           |     |
 | Paste                            | Shift+Insert     | Shift+Insert     |     |
-| Pen                              |                  | F12              |  *  |
+| Pen                              |                  | F12              | :x: |
 | Polygon                          |                  | Y                |     |
-| Position                         | Alt+F5           | Alt+F7           |  -  |
+| Position                         | Alt+F5           | Alt+F7           |:warning:|
 | Previous Page                    | PgUp             | PgUp             |     |
 | Print...                         | Ctrl+P           | Ctrl+P           |     |
 | Properties                       |                  | Alt+Enter        |     |
 | Rectangle                        |                  | F6               |     |
 | Redo %s                          | Ctrl+Shift+Z     | Ctrl+Shift+Z     |     |
-| Refresh Window                   | Ctrl+R           | Ctrl+W           |  -  |
+| Refresh Window                   | Ctrl+R           | Ctrl+W           |:warning:|
 | Repeat %s                        |                  | Ctrl+R           |     |
-| Rotate                           | Alt+F9           | Alt+F8           |  -  |
-| Save As...                       |                  | Ctrl+Shift+S     |  *  |
-| Save Selected Only...            | Ctrl+Shift+S     |                  |  *  |
+| Rotate                           | Alt+F9           | Alt+F8           |:warning:|
+| Save As...                       |                  | Ctrl+Shift+S     | :x: |
+| Save Selected Only...            | Ctrl+Shift+S     |                  | :x: |
 | Save...                          | Ctrl+S           | Ctrl+S           |     |
-| Scale                            | Alt+F6           | Alt+F9           |  -  |
+| Scale                            | Alt+F6           | Alt+F9           |:warning:|
 | Select All Objects               | Ctrl+A           | Ctrl+A           |     |
 | Shape                            |                  | F10              |     |
 | Size                             |                  | Alt+F10          |     |
 | Smart Drawing                    |                  | Shift+S          |     |
-| Snap to Grid                     | Alt+G            | Ctrl+Y           |  -  |
+| Snap to Grid                     | Alt+G            | Ctrl+Y           |:warning:|
 | Snap to Guide                    | Alt+I            |                  |     |
-| Snap to Objects                  | Alt+O            | Alt+Z            |  -  |
+| Snap to Objects                  | Alt+O            | Alt+Z            |:warning:|
 | Snap to Page                     | Alt+P            |                  |     |
 | Spell Check...                   |                  | Ctrl+F12         |     |
 | Spiral                           |                  | A                |     |
@@ -123,9 +129,9 @@
 | Super Nudge Up                   |                  | Shift+Up         |     |
 | Symbol Manager                   |                  | Ctrl+F3          |     |
 | Text                             |                  | F8               |     |
-| To Back of Layer                 | Ctrl+Shift+PgDn  | Shift+PgDn       |  -  |
+| To Back of Layer                 | Ctrl+Shift+PgDn  | Shift+PgDn       |:warning:|
 | To Back of Page                  |                  | Ctrl+End         |     |
-| To Front of Layer                | Ctrl+Shift+PgUp  | Shift+PgUp       |  -  |
+| To Front of Layer                | Ctrl+Shift+PgUp  | Shift+PgUp       |:warning:|
 | To Front of Page                 |                  | Ctrl+Home        |     |
 | Toggle Select/Shape mode         | Space            |                  |     |
 | Toggle Pick State                |                  | Ctrl+Space       |     |
@@ -139,13 +145,13 @@
 | View Manager                     |                  | Ctrl+F2          |     |
 | Visual Basic Editor ...          |                  | Alt+F11          |     |
 | What's This?                     |                  | Shift+F1         |     |
-| Zoom Tools                       | F2               | Z                |  -  |
+| Zoom Tools                       | F2               | Z                |:warning:|
 | Zoom Prev                        | F3               |                  |     |
 | Zoom One-Shot                    |                  | F2               |     |
 | Zoom Out                         |                  | F3               |     |
-| Zoom to Fit                      |                  | F4               |  *  |
+| Zoom to Fit                      |                  | F4               | :x: |
 | Zoom to Page                     | Shift+F4         | Shift+F4         |     |
-| Zoom to Selection                | F4               | Shift+F2         |  -  |
+| Zoom to Selection                | F4               | Shift+F2         |:warning:|
 |                                  |                  |                  |     |
 | **Text Editing**                 |                  |                  |     |
 | Bold                             |                  | Ctrl+B           |     |
