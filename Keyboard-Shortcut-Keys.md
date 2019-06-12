@@ -237,4 +237,4 @@
 | Description                         | sK1 v2.0rc4      | CorelDRAW        |     |
 | :---                                | :---:            | :---:            |:---:|
 | Temporarily will switch to Polyline | Alt+mouse        |                  |     |
-
+|                                     | Ctrl+Alt+mouse   |                  |     |
