@@ -230,3 +230,11 @@
 | End line                         | Dbl-click        |                  |     |
 | Add new subline                  | Ctrl+Dbl-click   |                  |     |
 | Cancel current line              | Esc              |                  |     |
+
+
+# Curve Tool Creators
+
+| Description                         | sK1 v2.0rc4      | CorelDRAW        |     |
+| :---                                | :---:            | :---:            |:---:|
+| Temporarily will switch to Polyline | Alt+mouse        |                  |     |
+
