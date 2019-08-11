@@ -6,7 +6,7 @@
 
 # Keyboard Shortcut Keys
 
-| Description                      | sK1 v2.0rc4      | CorelDRAW        |     |
+| Description                      | sK1 v2.0rc5      | CorelDRAW        |     |
 | :---                             | :---:            | :---:            |:---:|
 | **General**                      |                  |                  |     |
 | Align/Distribute                 | Ctrl+Shift+D     |                  |     |
@@ -152,6 +152,7 @@
 | Zoom to Fit                      |                  | F4               | :x: |
 | Zoom to Page                     | Shift+F4         | Shift+F4         |     |
 | Zoom to Selection                | F4               | Shift+F2         |:warning:|
+| Zoom to 100%                     | Ctrl+F4          |                  |     |                                                                    
 |                                  |                  |                  |     |
 | **Text Editing**                 |                  |                  |     |
 | Bold                             |                  | Ctrl+B           |     |
