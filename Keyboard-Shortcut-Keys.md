@@ -227,7 +227,7 @@
 | Description                      | sK1 v2.0rc4      | CorelDRAW        |     |
 | :---                             | :---:            | :---:            |:---:|
 | Temporarily disable snapping     | Shift+mouse      |                  |     |
-| Snap handles to angle steps      | Ctrl+mouse       | Ctrl+mouse       |     |
+| Snap handles to angle steps      | Ctrl+mouse       | Ctrl+mouse       | 15 degree(customizable) |
 | End line                         | Dbl-click        |                  |     |
 | Add new subline                  | Ctrl+Dbl-click   |                  |     |
 | Cancel current line              | Esc              |                  |     |
