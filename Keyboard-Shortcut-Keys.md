@@ -239,3 +239,16 @@
 | :---                                | :---:            | :---:            |:---:|
 | Temporarily will switch to Polyline | Alt+mouse        |                  |     |
 |                                     | Ctrl+Alt+mouse   |                  |     |
+
+
+# Rectangle / Elipse / Polygon Tool Creators
+| Description                         | sK1 v2.0rc4      | CorelDRAW        |     |
+| :---                                | :---:            | :---:            |:---:|
+| Symmetry from the center            | Shift+mouse      | Shift+mouse      |     |
+| Equal width and height              | Ctrl+mouse       | Ctrl+mouse       |     |
+
+
+# Rectangle / Edit mode
+| Description                      | sK1 v2.0rc4      | CorelDRAW        |     |
+| :---                             | :---:            | :---:            |:---:|
+| Change current corner            | Ctrl+mouse       | Ctrl+mouse       |     |
