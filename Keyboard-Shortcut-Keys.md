@@ -241,7 +241,7 @@
 |                                     | Ctrl+Alt+mouse   |                  |     |
 
 
-# Rectangle / Elipse / Polygon Tool Creators
+# Rectangle / Ellipse / Polygon Tool Creators
 | Description                         | sK1 v2.0rc4      | CorelDRAW        |     |
 | :---                                | :---:            | :---:            |:---:|
 | Symmetry from the center            | Shift+mouse      | Shift+mouse      |     |
@@ -252,3 +252,9 @@
 | Description                      | sK1 v2.0rc4      | CorelDRAW        |     |
 | :---                             | :---:            | :---:            |:---:|
 | Change current corner            | Ctrl+mouse       | Ctrl+mouse       |     |
+
+# Ellipse / Edit mode
+| Description                      | sK1 v2.0rc4      | CorelDRAW        |     |
+| :---                             | :---:            | :---:            |:---:|
+| Snap handles to angle steps      | Ctrl+mouse       | Ctrl+mouse       | 15 degree(customizable) |
+| Change type Pie/Chord            | Alt+mouse        | ?                | mouse cursor in/out ellipse |
