@@ -152,7 +152,8 @@
 | Zoom to Fit                      |                  | F4               | :x: |
 | Zoom to Page                     | Shift+F4         | Shift+F4         |     |
 | Zoom to Selection                | F4               | Shift+F2         |:warning:|
-| Zoom to 100%                     | Ctrl+F4          |                  |     |                                                                    
+| Zoom to 100%                     | Ctrl+F4          |                  |     |
+| Full screen preview              |                  | F9               |     |
 |                                  |                  |                  |     |
 | **Text Editing**                 |                  |                  |     |
 | Bold                             |                  | Ctrl+B           |     |
