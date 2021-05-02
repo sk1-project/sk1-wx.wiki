@@ -1,6 +1,8 @@
 This page lists the proposed icon names to be used by sK1.
 We have about 220 general icons.  
 
+Opened issues:
+
 - use system icons theme: [#107](https://github.com/sk1project/sk1-wx/issues/137)
 - use custom icons theme: [#137](https://github.com/sk1project/sk1-wx/issues/107)
 
