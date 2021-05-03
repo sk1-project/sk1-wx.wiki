@@ -26,12 +26,20 @@ on wxgtk3.0
   * [x] SVG import/export 
   * [ ] ...
 * sK1 2.0rc4
-  * [ ] task1
-  * [ ] task2
-  * [ ] task3
-    * [ ] sub-task1 for task3
-    * [ ] sub-task2 for task3
+  * [ ] support formats
+    * [ ] cmx
+    * [ ] ccx
+    * [ ] cgm
+    * [ ] wmf
+    * [ ] xar
     * [ ] ...
+
+* sK1 2.0rc5
+  * [ ] build system
+  * [ ] localization (l10n)
+  * [ ] tools improvement
+  * [ ] support formats
+
 * sK1 2.0 (release)
 * [ ] ...
 
