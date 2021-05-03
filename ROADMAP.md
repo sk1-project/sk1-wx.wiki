@@ -35,8 +35,8 @@ on wxgtk3.0
     * [ ] ...
 
 * sK1 2.0rc5
-  * [ ] build system
-  * [ ] localization (l10n)
+  * [x] build system
+  * [x] localization (l10n)
   * [ ] tools improvement
   * [ ] support formats
 
